@@ -1,0 +1,50 @@
+[
+  {
+    "Id": 1,
+    "Name": "\uBBF9\uC2A4\uCEE4\uD53C",
+    "Price": 200,
+    "Stock": 8
+  },
+  {
+    "Id": 2,
+    "Name": "\uACE0\uAE09\uBBF9\uC2A4\uCEE4\uD53C",
+    "Price": 300,
+    "Stock": 9
+  },
+  {
+    "Id": 3,
+    "Name": "\uBB3C",
+    "Price": 450,
+    "Stock": 10
+  },
+  {
+    "Id": 4,
+    "Name": "\uCE94\uCEE4\uD53C",
+    "Price": 500,
+    "Stock": 7
+  },
+  {
+    "Id": 5,
+    "Name": "\uC774\uC628\uC74C\uB8CC",
+    "Price": 550,
+    "Stock": 9
+  },
+  {
+    "Id": 6,
+    "Name": "\uACE0\uAE09\uCE94\uCEE4\uD53C",
+    "Price": 700,
+    "Stock": 9
+  },
+  {
+    "Id": 7,
+    "Name": "\uD0C4\uC0B0\uC74C\uB8CC",
+    "Price": 750,
+    "Stock": 8
+  },
+  {
+    "Id": 8,
+    "Name": "\uD2B9\uD654\uC74C\uB8CC",
+    "Price": 800,
+    "Stock": 9
+  }
+]

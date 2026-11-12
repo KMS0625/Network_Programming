@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Vending_Machine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\service\\vendingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\service\\vendingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\ui\\mainwindow - \uBCF5\uC0AC.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\ui\\mainwindow - \uBCF5\uC0AC.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\service\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\service\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\managers\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\managers\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\models\\passwordchangeresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\models\\passwordchangeresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\managers\\paymentsessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\managers\\paymentsessionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\models\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\models\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\managers\\drinkmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\managers\\drinkmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|c:\\vending_machine\\vending_machine\\source\\managers\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910AD8EF-2944-4FDF-9183-C984562D7D2A}|Vending_Machine\\Vending_Machine.csproj|solutionrelative:vending_machine\\source\\managers\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\App.xaml.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\App.xaml.cs",
+              "RelativeToolTip": "Vending_Machine\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxQAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:35:41.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Service\\AdminService.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Service\\AdminService.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Service\\AdminService.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Service\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:35:30.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow - \uBCF5\uC0AC.xaml.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\UI\\MainWindow - \uBCF5\uC0AC.xaml.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\UI\\MainWindow - \uBCF5\uC0AC.xaml.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\UI\\MainWindow - \uBCF5\uC0AC.xaml.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\UI\\MainWindow - \uBCF5\uC0AC.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:35:00.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\LoginManager.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Managers\\LoginManager.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\LoginManager.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Managers\\LoginManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvx8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:31:33.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DrinkManager.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\DrinkManager.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Managers\\DrinkManager.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\DrinkManager.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Managers\\DrinkManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:27:27.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PaymentSessionManager.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\PaymentSessionManager.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Managers\\PaymentSessionManager.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\PaymentSessionManager.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Managers\\PaymentSessionManager.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:27:25.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VendingService.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Service\\VendingService.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Service\\VendingService.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Service\\VendingService.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Service\\VendingService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwFsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:15:31.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileManager.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\FileManager.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Managers\\FileManager.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Managers\\FileManager.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Managers\\FileManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:27:27.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PasswordChangeResult.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Models\\PasswordChangeResult.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Models\\PasswordChangeResult.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Models\\PasswordChangeResult.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Models\\PasswordChangeResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T23:26:43.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Password.cs",
+              "DocumentMoniker": "C:\\Vending_Machine\\Vending_Machine\\Source\\Models\\Password.cs",
+              "RelativeDocumentMoniker": "Vending_Machine\\Source\\Models\\Password.cs",
+              "ToolTip": "C:\\Vending_Machine\\Vending_Machine\\Source\\Models\\Password.cs",
+              "RelativeToolTip": "Vending_Machine\\Source\\Models\\Password.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T22:32:40.586Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

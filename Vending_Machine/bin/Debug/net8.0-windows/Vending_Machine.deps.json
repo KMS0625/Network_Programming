@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Vending_Machine/1.0.0": {
+        "runtime": {
+          "Vending_Machine.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vending_Machine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
